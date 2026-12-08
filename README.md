@@ -13,9 +13,10 @@ When implementation gets cheap in the agent era, what matters is intuition for s
 [honobox](https://github.com/ieuforu/honobox) — LLM gateway &amp; streaming / tool-call trace inspector · [live](https://inspector.selena.ink)<br />
 [Amnesia](https://github.com/ieuforu/Amnesia) — macOS app to browse, resume &amp; clear Claude Code / Codex sessions
 
-<sub>Internals &amp; Canvas</sub><br />
+<sub>Graphics &amp; Internals</sub><br />
+[sandcore](https://github.com/ieuforu/sandcore) — Zig WASM + WebGL2 falling-sand dungeon with 2D raymarched lighting · [live](https://sandcore.selena.ink)<br />
+[railparry](https://github.com/ieuforu/railparry) — 90s anime cel-shaded 3D parry boss rush in Three.js &amp; GLSL · [live](https://railparry.selena.ink)<br />
 [repoatlas](https://github.com/ieuforu/repoatlas) — 120fps silicon die-shot explorer for any GitHub repo · [live](https://atlas.selena.ink)<br />
-[simulator-re](https://github.com/ieuforu/simulator-re) — Reverse engineering iOS Simulator to SpringBoard (0 RGBA pixel diff)<br />
-[frontend-labs](https://github.com/ieuforu/frontend-labs) — Virtual list, worker pool &amp; quadtree canvas labs · [live](https://labs.selena.ink)
+[simulator-re](https://github.com/ieuforu/simulator-re) — Reverse engineering iOS Simulator to SpringBoard (0 RGBA pixel diff)
 
 <sub>[selena.ink](https://selena.ink) · [x.com/ieuforu](https://x.com/ieuforu) · open to remote engineering roles · [repositories](https://github.com/ieuforu?tab=repositories&type=source)</sub>
