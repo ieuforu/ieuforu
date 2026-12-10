@@ -17,6 +17,7 @@ When implementation gets cheap in the agent era, what matters is intuition for s
 [sandcore](https://github.com/ieuforu/sandcore) — Zig WASM + WebGL2 falling-sand dungeon with 2D raymarched lighting · [live](https://sandcore.selena.ink)<br />
 [railparry](https://github.com/ieuforu/railparry) — 90s anime cel-shaded 3D parry boss rush in Three.js &amp; GLSL · [live](https://railparry.selena.ink)<br />
 [repoatlas](https://github.com/ieuforu/repoatlas) — 120fps silicon die-shot explorer for any GitHub repo · [live](https://atlas.selena.ink)<br />
+[LogiBattery](https://github.com/ieuforu/LogiBattery) — ~1 MB native Swift macOS menu bar &amp; WidgetKit Logitech mouse battery monitor (HID++ 2.0, 0% idle CPU)<br />
 [simulator-re](https://github.com/ieuforu/simulator-re) — Reverse engineering iOS Simulator to SpringBoard (0 RGBA pixel diff)
 
-<sub>[selena.ink](https://selena.ink) · [x.com/ieuforu](https://x.com/ieuforu) · open to remote engineering roles · [repositories](https://github.com/ieuforu?tab=repositories&type=source)</sub>
+<sub>[selena.ink](https://selena.ink) ([en](https://selena.ink/en/)) · [x.com/ieuforu](https://x.com/ieuforu) · open to remote engineering roles · [repositories](https://github.com/ieuforu?tab=repositories&type=source)</sub>
