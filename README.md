@@ -14,6 +14,7 @@ When implementation gets cheap in the agent era, what matters is intuition for s
 [Amnesia](https://github.com/ieuforu/Amnesia) — macOS app to browse, resume &amp; clear Claude Code / Codex sessions
 
 <sub>Graphics &amp; Internals</sub><br />
+[vellum](https://github.com/ieuforu/vellum) — Zero-dependency WebGPU infinite canvas &amp; live WGSL node shader lab (100k-node compute culling) · [live](https://vellum.selena.ink)<br />
 [sandcore](https://github.com/ieuforu/sandcore) — Zig WASM + WebGL2 falling-sand dungeon with 2D raymarched lighting · [live](https://sandcore.selena.ink)<br />
 [railparry](https://github.com/ieuforu/railparry) — 90s anime cel-shaded 3D parry boss rush in Three.js &amp; GLSL · [live](https://railparry.selena.ink)<br />
 [repoatlas](https://github.com/ieuforu/repoatlas) — 120fps silicon die-shot explorer for any GitHub repo · [live](https://atlas.selena.ink)<br />
