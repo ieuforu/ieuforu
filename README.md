@@ -4,7 +4,7 @@
   <img align="right" width="120" alt="Botanical ink illustration" src="./assets/botanical-light.png" />
 </picture>
 
-TypeScript × Go × Swift, though not limited to any stack.
+’05. TypeScript × Go × Swift.
 
 When implementation gets cheap in the agent era, what matters is intuition for systems.
 
